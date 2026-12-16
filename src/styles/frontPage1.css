@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background: #f6f3ec;
+}
+.front-page{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.auth-container{
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.left-panel{
+    width: 40%;
+    background-color: black;
+    color: white;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.right-panel{
+    width: 60%;
+    background-color: white;
+    display: flex;
+     flex-direction: column;
+      justify-content: center;
+     align-items: center;
+     padding-right: 50px;
+}
+
+.logo-btn{
+    width:42px;
+    height:42px;
+    
+    border-radius:50%;
+
+    background:#201b17;
+    color:white;
+    font-size: 18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+}
+
+.header{
+     display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 90px;
+}
+
+.hero-title{
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.description{
+    margin-top: 30px;
+    color: #d1d5db;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.footer{
+    margin-top: auto;
+    color: #9ca3af;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.fotter p{
+    margin: 0;
+}
+
+.footer-logo{
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #201b17;
+    color: white;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.orange-text{
+    color: #ff7a18;
+}
+
+.welcome-box{
+    width: 400px;
+    text-align: center;
+}
+
+.welcome-title{
+     font-size: 2.5rem;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 10px;
+    
+}
+
+.welcome-subtitle{
+    color: gray;
+    margin-bottom: 50px;
+    line-height: 1.7;
+    font-size: 18px;
+     
+}
+
+.button-group{
+    display: flex;
+    width: 350px;
+    background: #ece6df;
+    border-radius : 20px;
+    padding : 5px;
+    margin-bottom: 30px;
+}
+
+.tab-button{
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 12px;
+    border-radius: 20px;
+    cursor : pointer;
+    font-size: 15px;
+}
+
+.tab-button:first-child{
+    background: white;
+    font-weight: bold;
+}
+
+.main-btn{
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 16px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+    margin-bottom: 20px;
+}
+
+.login-btn{
+    background: black;
+    color: white;
+}
+
+.login-btn:hover{
+    background: #333;
+}
+
+.signup-btn{
+    background: #f3ece5;
+    color: #222;
+    border: 1px solid #ddd;
+}
+
+.signup-btn:hover{
+    background: #ece3da;
+}
+
+/* for responsive */
+
+@media(max-width:900px){
+    .auth-container{
+        flex-direction: column;
+    }
+
+    .left-panel,
+    .right-panel{
+        width: 100%;
+    }
+
+    .left-panel{
+        padding: 40px;
+    }
+
+    .hero-title{
+        font-size: 40px;
+    }
+
+    .welcome-box{
+        width: 90%;
+        padding: 40px 0;
+    }
+}
+

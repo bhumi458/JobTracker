@@ -1,0 +1,368 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f1e8;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  color: #33291f;
+}
+
+.add-company-page {
+  --brand: #8a4a26;
+  --gradient: linear-gradient(135deg, #c2703d, #8a4a26);
+  --border: #e8dfd0;
+  --soft: #fbf6ec;
+  --peach: #fff1e6;
+  --text: #33291f;
+  --muted: #8a7f70;
+  --danger: #b3382a;
+  --success: #2f7d4f;
+
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px 70px;
+}
+
+.add-company-card {
+  width: 100%;
+  max-width: 620px;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #ece4d6;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(80, 55, 30, 0.06);
+}
+
+.back-btn {
+  margin-bottom: 26px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  color: var(--brand);
+}
+
+.add-company-card h1 {
+  margin-bottom: 6px;
+  color: var(--text);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.subtitle {
+  margin-bottom: 32px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.form-group {
+  margin-bottom: 26px;
+}
+
+.form-group label,
+.website-box label {
+  display: block;
+  margin-bottom: 10px;
+  color: #6b5f52;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.form-group label span {
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.required-star {
+  color: var(--danger);
+}
+
+.form-group input[type="text"],
+.form-group input[type="url"],
+.package-group input,
+.website-box input {
+  width: 100%;
+  height: 52px;
+  padding: 0 18px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #ffffff;
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input::placeholder,
+.package-group input::placeholder,
+.website-box input::placeholder {
+  color: #b5aa98;
+}
+
+.form-group input:focus,
+.package-group input:focus,
+.website-box input:focus {
+  border-color: #c2703d;
+  box-shadow: 0 0 0 4px rgba(194, 112, 61, 0.14);
+}
+
+.package-group input:disabled {
+  background: #f7f3ea;
+  color: #b5aa98;
+  cursor: not-allowed;
+}
+
+.option-group {
+  display: flex;
+  gap: 10px;
+}
+
+.option {
+  flex: 1;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #ffffff;
+  color: #6b5f52;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.option:hover {
+  background: var(--soft);
+}
+
+.option.active {
+  background: var(--peach);
+  border-color: #e0a17a;
+  color: var(--brand);
+}
+
+.option.easy.active {
+  background: #e8f5ec;
+  border-color: #8fcaa3;
+  color: var(--success);
+}
+
+.option.medium.active {
+  background: #fdf3dc;
+  border-color: #e6c36e;
+  color: #9a6b0a;
+}
+
+.option.hard.active {
+  background: #fdeceb;
+  border-color: #e8a39b;
+  color: var(--danger);
+}
+
+.tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.tag {
+  padding: 9px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #ffffff;
+  color: #6b5f52;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.tag:hover {
+  background: var(--soft);
+}
+
+.tag.active {
+  background: var(--peach);
+  border-color: #e0a17a;
+  color: var(--brand);
+}
+
+.package-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.package-group p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.terms {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.checkBox {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--brand);
+  cursor: pointer;
+}
+
+.form-group .terms label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.website-box {
+  margin-bottom: 24px;
+  padding: 20px;
+  background: var(--soft);
+  border: 1px solid #efe5d3;
+  border-radius: 18px;
+}
+
+.website-box label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.website-box label svg {
+  font-size: 17px;
+  color: var(--brand);
+}
+
+.field-hint {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.field-error {
+  margin-top: 9px;
+  color: var(--danger);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.name-warning {
+  margin-top: 12px;
+  padding: 14px 16px;
+  background: #fdf3f0;
+  border: 1px solid #f1cfc6;
+  border-radius: 14px;
+  color: var(--danger);
+  font-size: 14px;
+}
+
+.name-warning button {
+  margin-top: 10px;
+  padding: 9px 16px;
+  border: 1px solid #e3a79c;
+  border-radius: 12px;
+  background: #ffffff;
+  color: var(--danger);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.name-warning button:hover {
+  background: #fdeceb;
+}
+
+.warning {
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.add-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 15px;
+  border: none;
+  border-radius: 16px;
+  background: var(--gradient);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(138, 74, 38, 0.3);
+  cursor: pointer;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+.add-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.add-btn:disabled {
+  background: #e8dfd0;
+  color: #a89c8a;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.bottom-text {
+  margin-top: 12px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.bottom-text.ok {
+  color: var(--success);
+}
+
+@media (max-width: 600px) {
+  .add-company-page {
+    padding: 20px 14px 50px;
+  }
+
+  .add-company-card {
+    padding: 24px 20px;
+  }
+
+  .option-group {
+    flex-direction: column;
+  }
+
+  .package-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .package-group p {
+    text-align: center;
+  }
+}

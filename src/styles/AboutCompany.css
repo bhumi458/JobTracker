@@ -1,0 +1,326 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: #f7f5f2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #171717;
+}
+
+
+ 
+
+.about-company-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 55px 20px;
+}
+
+ 
+
+.about-company-card {
+    width: 850px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e1db;
+    border-radius: 24px;
+
+    padding: 32px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+
+ 
+
+.back-btn {
+    border: none;
+    background: transparent;
+
+    color: #777;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    margin-bottom: 30px;
+}
+
+.back-btn:hover {
+    color: #111;
+}
+
+
+ 
+
+.company-header {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+ 
+
+.company-logo {
+    width: 75px;
+    height: 75px;
+
+    border-radius: 18px;
+
+    background: #e8dfd5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 32px;
+    font-weight: 700;
+
+    color: #806342;
+}
+
+ 
+
+.company-info {
+    flex: 1;
+}
+
+.company-info h2 {
+    font-size: 32px;
+    font-weight: 700;
+
+    margin-bottom: 5px;
+}
+
+.company-info p {
+    color: #16834c;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+ 
+
+.link-btn {
+    padding: 12px 20px;
+
+    border: 1px solid #222;
+    border-radius: 12px;
+
+    background: #171717;
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.link-btn:hover {
+    background: #333;
+}
+
+
+ 
+
+.company-tags {
+    display: flex;
+
+    gap: 8px;
+
+    margin-top: 25px;
+}
+
+.company-tags button {
+    padding: 7px 14px;
+
+    border-radius: 20px;
+
+    border: 1px solid #dedbd6;
+
+    background: #f8f6f3;
+
+    color: #444;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+ 
+
+.company-tags button:nth-child(1) {
+    color: #1769aa;
+    background: #eef6ff;
+    border-color: #d5e8fa;
+}
+
+.company-tags button:nth-child(2) {
+    color: #c66a00;
+    background: #fff4df;
+    border-color: #f3dfb9;
+}
+
+.company-tags button:nth-child(3) {
+    color: #555;
+    background: #f4f4f4;
+}
+
+.company-tags button:nth-child(4) {
+    color: #16834c;
+    background: #eaf8f0;
+    border-color: #ccebd9;
+}
+
+
+ 
+
+.company-description {
+    margin-top: 25px;
+
+    color: #666;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+}
+
+
+ 
+
+.hiring-process {
+    margin-top: 35px;
+}
+
+
+.section-title {
+    color: #a49d93;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+
+    margin-bottom: 18px;
+}
+
+
+.hiring-process ul {
+    list-style: none;
+
+    padding-left: 0;
+}
+
+
+.hiring-process li {
+    position: relative;
+
+    padding-left: 25px;
+
+    margin-bottom: 18px;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    color: #333;
+}
+
+
+ 
+
+.hiring-process li::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 6px;
+
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: #d8d5d0;
+}
+
+
+ 
+
+.hiring-process li:first-child::before {
+    background: #222;
+}
+
+
+ 
+
+.apply-btn {
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #171717;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.apply-btn:hover {
+    background: #333;
+}
+
+
+ 
+
+@media (max-width: 700px) {
+
+    .about-company-page {
+        padding: 30px 15px;
+    }
+
+    .about-company-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .company-header {
+        flex-wrap: wrap;
+    }
+
+    .link-btn {
+        width: 100%;
+    }
+
+    .company-tags {
+        flex-wrap: wrap;
+    }
+}
+
+
+

@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f2ea;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-card {
+    position: absolute;
+
+    top: 45px;
+    right: 0;
+
+    z-index: 2000;
+}
+
+.profile-page {
+    width: 235px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+    overflow: hidden;
+}
+
+.profile-info {
+    padding: 18px;
+}
+
+.profile-name {
+    font-size: 16px;
+    font-weight: 700;
+
+    color: #273142;
+
+    margin-bottom: 6px;
+}
+
+.profile-email {
+    font-size: 13px;
+
+    color: #718096;
+}
+
+.profile-page ul {
+    list-style: none;
+
+    padding: 5px 0;
+
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-page li {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 18px;
+
+    font-size: 15px;
+
+    color: #3d4a5c;
+
+    cursor: pointer;
+}
+
+.profile-page li:hover {
+    background: #f7f7f7;
+}
+
+.profile-page li svg {
+    font-size: 20px;
+
+    color: #9aa8ba;
+}
+
+.profile-logout {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px 18px;
+
+    border: none;
+
+    background: white;
+
+    color: #ef4444;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    text-align: left;
+}
+
+.profile-logout:hover {
+    background: #fff5f5;
+}
+
+.profile-logout svg {
+    font-size: 20px;
+}

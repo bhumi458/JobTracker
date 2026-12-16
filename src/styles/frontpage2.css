@@ -1,0 +1,232 @@
+@import "tailwindcss";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.front-page{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.auth-container{
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.left-panel{
+    width: 40%;
+    background-color: black;
+    color: white;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.right-panel{
+    width: 60%;
+    background-color: white;
+    display: flex;
+     flex-direction: column;
+      justify-content: center;
+     align-items: center;
+     padding-right: 50px;
+}
+
+.logo-btn{
+    width:38px;
+    height:38px;
+    
+    border-radius:50%;
+
+    background:#201b17;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+}
+ 
+.header{
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 80px;
+}
+
+.hero-title{
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.description{
+    margin-top: 25px;
+    color: #d1d5db;
+    line-height: 1.8;
+}
+
+.feature-list{
+    margin-top: 40px;
+    list-style: none;
+}
+
+.feature-item{
+    margin-bottom: 20px;
+    font-size: 18px;
+    gap: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.feature-icon{
+    color: green;
+    font-size: 20px;
+
+}
+
+.footer{
+    margin-top: auto;
+    color: #9ca3af;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.fotter p{
+    margin: 0;
+}
+
+.footer-logo{
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #201b17;
+    color: white;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+ 
+ 
+.orange-text{
+    color: #ff7a18;
+}
+
+.welcome-title{
+     font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    
+}
+
+.welcome-subtitle{
+    color: gray;
+    margin-bottom: 30px;
+     
+     
+}
+
+.button-group{
+    display: flex;
+    width: 350px;
+    background: #ece6df;
+    border-radius : 20px;
+    padding : 5px;
+    margin-bottom: 30px;
+}
+
+.tab-button{
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 12px;
+    border-radius: 20px;
+    cursor : pointer;
+    font-size: 15px;
+}
+
+.tab-button:first-child{
+    background: white;
+    font-weight: bold;
+}
+
+.login-form{
+    width: 350px;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label{
+    margin-bottom: 6px;
+    font-size: 15px;
+    font-weight: 700;
+
+}
+
+.form-group input{
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius : 15px;
+    outline: none;
+}
+
+.terms{
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     margin-bottom: 18px;
+}
+
+.terms input{
+    width: 18px;
+    height: 18px;
+}
+
+.terms label{
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.terms label .S1 ,
+.terms label .S2{
+    color: blue;
+}
+
+.create-btn{
+   background: black;
+   color: white;
+   font-size: 20px;
+   padding: 16px 24px;
+   border-radius: 30px;
+   margin-top: 10px;
+   width: 100%;
+   max-width: 100%;
+   cursor: pointer;
+   display: inline-flex;
+   justify-content: center;
+   align-items: center;
+
+}
+
+.signup-text{
+    display: flex;
+    justify-content: center;
+    color: grey;
+    font-size: 15px;
+}
+
+.signup-text .login-link{
+     color: blue;
+     padding-left: 1px;
+}
