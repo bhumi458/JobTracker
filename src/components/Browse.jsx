@@ -1,11 +1,11 @@
-import React, {useState} from "react";
+import React, { useState } from "react";
 import "../styles/Browse.css";
 import Navbar from "./Navbar";
- 
+
 import { IoIosSearch } from "react-icons/io";
 import { TbMathGreater } from "react-icons/tb";
 
-const Browse = ({onNavigate}) => {
+const Browse = ({ onNavigate }) => {
 
   const [search, setSearch] = useState("");
 
@@ -120,15 +120,20 @@ const Browse = ({onNavigate}) => {
     }
   ];
 
-      const filteredCompanies = companies.filter((company) => 
-      company.name.toLowerCase().includes(search.toLowerCase()));
+  const filteredCompanies = companies.filter((company) =>
+    company.name.toLowerCase().includes(search.toLowerCase())
+  );
 
+  const openCompany = (name) => {
+    localStorage.setItem("selected_company", name);
+    onNavigate("about");
+  };
 
   return (
     <div className="browse">
 
       <Navbar onNavigate={onNavigate} />
-      
+
       <section className="browse-header">
 
         <div className="header-left">
@@ -143,20 +148,7 @@ const Browse = ({onNavigate}) => {
 
         </div>
 
-        <button className="browse-add-btn"
-              onClick={() => onNavigate("add")}>
-          + Add Applications
-        </button>
-
-        <button className="browse-add-btn"
-        onClick={() => onNavigate("apply")}
-        >
-          Log Applications
-        </button>
-
       </section>
-
-       
 
       <section className="search">
 
@@ -166,23 +158,19 @@ const Browse = ({onNavigate}) => {
           type="text"
           placeholder="Search Companies..."
           className="search-input"
-
           value={search}
-
           onChange={(event) => setSearch(event.target.value)}
         />
 
       </section>
 
-    
-
       <section className="bottom-section">
 
         <div className="company-section">
 
-          {filteredCompanies.map((company, index) => (
+          {filteredCompanies.map((company) => (
 
-            <div className="company-card" key={index}>
+            <div className="company-card" key={company.name}>
 
               <div className="company-logo">
                 {company.letter}
@@ -206,10 +194,11 @@ const Browse = ({onNavigate}) => {
 
               </div>
 
-
-              <button className="view-btn" 
-              onClick={() => onNavigate("about")}>
-                   View process
+              <button
+                className="view-btn"
+                onClick={() => openCompany(company.name)}
+              >
+                View process
                 <TbMathGreater />
               </button>
 

@@ -1,326 +1,280 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-
-body {
-    background: #f7f5f2;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #171717;
-}
-
-
- 
+@import "tailwindcss";
 
 .about-company-page {
-    min-height: 100vh;
+  --brand: #8a4a26;
+  --gradient: linear-gradient(135deg, #c2703d, #8a4a26);
+  --border: #ece4d6;
+  --soft: #fbf6ec;
+  --peach: #fff1e6;
+  --text: #33291f;
+  --muted: #8a7f70;
 
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-
-    padding: 55px 20px;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px 70px;
+  background: #f5f1e8;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  color: var(--text);
 }
 
- 
+.about-company-page *,
+.about-company-page *::before,
+.about-company-page *::after {
+  box-sizing: border-box;
+}
 
 .about-company-card {
-    width: 850px;
-
-    background: #ffffff;
-
-    border: 1px solid #e5e1db;
-    border-radius: 24px;
-
-    padding: 32px;
-
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  max-width: 860px;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(80, 55, 30, 0.06);
 }
 
-
- 
-
 .back-btn {
-    border: none;
-    background: transparent;
-
-    color: #777;
-
-    font-size: 15px;
-    font-weight: 500;
-
-    cursor: pointer;
-
-    margin-bottom: 30px;
+  margin-bottom: 26px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .back-btn:hover {
-    color: #111;
+  color: var(--brand);
 }
-
-
- 
 
 .company-header {
-    display: flex;
-    align-items: center;
-
-    gap: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
-
-
- 
 
 .company-logo {
-    width: 75px;
-    height: 75px;
-
-    border-radius: 18px;
-
-    background: #e8dfd5;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    font-size: 32px;
-    font-weight: 700;
-
-    color: #806342;
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: #efe5d6;
+  color: var(--brand);
+  font-size: 30px;
+  font-weight: 800;
 }
 
- 
-
 .company-info {
-    flex: 1;
+  flex: 1;
+  min-width: 0;
 }
 
 .company-info h2 {
-    font-size: 32px;
-    font-weight: 700;
-
-    margin-bottom: 5px;
+  margin: 0 0 4px;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  color: var(--text);
 }
 
 .company-info p {
-    color: #16834c;
-
-    font-size: 17px;
-    font-weight: 700;
+  margin: 0;
+  color: #2f7d4f;
+  font-size: 17px;
+  font-weight: 700;
 }
 
-
- 
-
 .link-btn {
-    padding: 12px 20px;
-
-    border: 1px solid #222;
-    border-radius: 12px;
-
-    background: #171717;
-    color: white;
-
-    font-size: 14px;
-    font-weight: 600;
-
-    cursor: pointer;
+  flex-shrink: 0;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 16px;
+  background: var(--gradient);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(138, 74, 38, 0.3);
+  cursor: pointer;
+  transition: transform 0.15s, opacity 0.15s;
 }
 
 .link-btn:hover {
-    background: #333;
+  transform: translateY(-1px);
+  opacity: 0.95;
 }
 
-
- 
-
 .company-tags {
-    display: flex;
-
-    gap: 8px;
-
-    margin-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 22px 0 18px;
 }
 
 .company-tags button {
-    padding: 7px 14px;
-
-    border-radius: 20px;
-
-    border: 1px solid #dedbd6;
-
-    background: #f8f6f3;
-
-    color: #444;
-
-    font-size: 13px;
-    font-weight: 600;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--soft);
+  color: #6b5f52;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: default;
 }
-
-
- 
-
-.company-tags button:nth-child(1) {
-    color: #1769aa;
-    background: #eef6ff;
-    border-color: #d5e8fa;
-}
-
-.company-tags button:nth-child(2) {
-    color: #c66a00;
-    background: #fff4df;
-    border-color: #f3dfb9;
-}
-
-.company-tags button:nth-child(3) {
-    color: #555;
-    background: #f4f4f4;
-}
-
-.company-tags button:nth-child(4) {
-    color: #16834c;
-    background: #eaf8f0;
-    border-color: #ccebd9;
-}
-
-
- 
 
 .company-description {
-    margin-top: 25px;
-
-    color: #666;
-
-    font-size: 16px;
-
-    line-height: 1.6;
+  margin-bottom: 8px;
+  color: #6b5f52;
+  font-size: 16px;
+  line-height: 1.6;
 }
 
+.company-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  margin: 22px 0 28px;
+  padding: 20px 22px;
+  background: var(--soft);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
 
- 
+.detail-item span {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.detail-item b,
+.detail-item a {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.detail-item a {
+  color: var(--brand);
+}
+
+.detail-item a:hover {
+  text-decoration: underline;
+}
 
 .hiring-process {
-    margin-top: 35px;
+  margin-bottom: 30px;
 }
-
 
 .section-title {
-    color: #a49d93;
-
-    font-size: 13px;
-
-    font-weight: 700;
-
-    letter-spacing: 1.2px;
-
-    margin-bottom: 18px;
+  margin: 0 0 18px;
+  color: #6b5f52;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
 }
 
-
-.hiring-process ul {
-    list-style: none;
-
-    padding-left: 0;
+.round-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
 
-
-.hiring-process li {
-    position: relative;
-
-    padding-left: 25px;
-
-    margin-bottom: 18px;
-
-    font-size: 16px;
-
-    font-weight: 600;
-
-    color: #333;
+.round-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
 }
 
-
- 
-
-.hiring-process li::before {
-    content: "";
-
-    position: absolute;
-
-    left: 0;
-    top: 6px;
-
-    width: 9px;
-    height: 9px;
-
-    border-radius: 50%;
-
-    background: #d8d5d0;
+.round-number {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--peach);
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 800;
 }
 
-
- 
-
-.hiring-process li:first-child::before {
-    background: #222;
+.round-list b {
+  color: var(--text);
+  font-size: 16px;
 }
 
+.round-list p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
 
- 
+.source-note {
+  margin-top: 16px;
+  color: #a39a8c;
+  font-size: 12px;
+  line-height: 1.5;
+}
 
 .apply-btn {
-    width: 100%;
-
-    margin-top: 25px;
-
-    padding: 15px;
-
-    border: none;
-
-    border-radius: 12px;
-
-    background: #171717;
-
-    color: white;
-
-    font-size: 15px;
-
-    font-weight: 600;
-
-    cursor: pointer;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 18px;
+  background: var(--gradient);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(138, 74, 38, 0.3);
+  cursor: pointer;
+  transition: transform 0.15s, opacity 0.15s;
 }
 
 .apply-btn:hover {
-    background: #333;
+  transform: translateY(-1px);
+  opacity: 0.95;
 }
 
+@media (max-width: 640px) {
+  .about-company-page {
+    padding: 20px 14px 50px;
+  }
 
- 
+  .about-company-card {
+    padding: 24px 20px;
+  }
 
-@media (max-width: 700px) {
+  .company-header {
+    flex-wrap: wrap;
+  }
 
-    .about-company-page {
-        padding: 30px 15px;
-    }
+  .link-btn {
+    width: 100%;
+    text-align: center;
+  }
 
-    .about-company-card {
-        width: 100%;
-        padding: 25px;
-    }
-
-    .company-header {
-        flex-wrap: wrap;
-    }
-
-    .link-btn {
-        width: 100%;
-    }
-
-    .company-tags {
-        flex-wrap: wrap;
-    }
+  .company-details {
+    gap: 20px;
+  }
 }
-
-
-

@@ -1,142 +1,372 @@
 @import "tailwindcss";
 
- 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.log-page {
+  --brand: #8a4a26;
+  --gradient: linear-gradient(135deg, #c2703d, #8a4a26);
+  --border: #e8dfd0;
+  --soft: #f3eee4;
+  --peach: #fff1e6;
+  --text: #33291f;
+  --muted: #8a7f70;
+  --danger: #b3382a;
+
+  min-height: 100vh;
+  padding: 30px 20px 70px;
+  background: #f5f1e8;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  color: var(--text);
 }
 
- 
-body {
-    background: #f7f5f2;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #111;
+.log-page *,
+.log-page *::before,
+.log-page *::after {
+  box-sizing: border-box;
 }
 
- .apply-company-card {
-    min-height: 100vh;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.log-card {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 28px;
+  box-shadow: 0 4px 24px rgba(80, 55, 30, 0.07);
 }
 
-.apply-company-div{
-    width: 500px;
-    min-height: 100vh;
-    background: white;
-    padding: 30px;
-    border-left: 1px solid #e5ddd3;
+.log-back {
+  margin-bottom: 28px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--brand);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
 }
 
-.back-btn {
-    border: none;
-    background: transparent;
-
-    color: #777;
-
-    font-size: 15px;
-    font-weight: 500;
-
-    cursor: pointer;
-
-    margin-bottom: 30px;
+.log-back:hover {
+  text-decoration: underline;
 }
 
-.back-btn:hover {
-    color: #111;
+.log-title {
+  margin: 0 0 8px;
+  color: #3a2615;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.1;
 }
 
-.apply-company-div h2{
-    font-size: 28px;
-    font-weight: 700;
-    margin-bottom: 6px;
+.log-subtitle {
+  margin: 0 0 32px;
+  color: var(--muted);
+  font-size: 16px;
 }
 
-.apply-company-div > p{
-    color: #777;
-    font-size: 14px;
-    margin-bottom: 25px;
+.log-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 26px;
+  min-width: 0;
 }
 
-.apply-company-div p{
-    font-size: 13px;
-    font-weight: 700;
-    color: #555;
-    margin-bottom: 8px;
+.log-field label {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
 }
 
-.apply-company-div input[type="text"],
-.apply-company-div input[type="date"] {
-    width: 100%;
-    height: 46px;
-    padding: 0 14px;
-    border: 1px solid #e3dbd0;
-    border-radius: 12px;
-    outline: none;
-    font-size: 14px;
-    background: white;
-    margin-bottom: 20px;
+.log-field label b {
+  color: var(--danger);
 }
 
-.apply-company-div input:focus{
-    border-color: #999;
+.log-field label span {
+  color: var(--muted);
+  font-weight: 500;
 }
 
-.about-salary{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
+.log-input {
+  width: 100%;
+  height: 56px;
+  padding: 0 20px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: #ffffff;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-.about-salary p{
-    margin-bottom: 8px;
+.log-input::placeholder {
+  color: #b5aa98;
 }
 
-.about-tags{
-    margin-top: 5px;
-    margin-bottom: 22px;
+.log-input:focus {
+  border-color: #c2703d;
+  box-shadow: 0 0 0 4px rgba(194, 112, 61, 0.14);
 }
 
-.about-tags button{
-    padding: 9px 14px;
-    margin-right: 7px;
-    margin-bottom: 8px;
-    border: 1px solid #e3dbd0;
-    border-radius: 20px;
-    background: white;
-    color: #666;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
+.log-has-error {
+  border-color: #e0877a;
+  background: #fffafa;
 }
 
-.about-tags button:hover{
-    background: #f5f2ed;
+.log-textarea {
+  height: 110px;
+  padding: 16px 20px;
+  resize: vertical;
 }
 
-.applications{
-    margin-top: 5px;
+.log-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
 }
 
-.application input{
-    width: 100%;
+.log-error {
+  margin: 0;
+  color: var(--danger);
+  font-size: 13px;
 }
 
-.about-button{
-    width: 100%;
-    height: 48px;
-    margin-top: 10px;
-    border: none;
-    border-radius: 12px;
-    background: #222;
-    color: white;
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
+.log-search {
+  position: relative;
 }
 
-.about-button:hover{
-    background: #000;
+.log-search input {
+  width: 100%;
+  height: 56px;
+  padding: 0 20px 0 50px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: #ffffff;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.log-search input:focus {
+  border-color: #c2703d;
+  box-shadow: 0 0 0 4px rgba(194, 112, 61, 0.14);
+}
+
+.log-search input::placeholder {
+  color: #b5aa98;
+}
+
+.log-search-icon {
+  position: absolute;
+  left: 18px;
+  top: 19px;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.log-list {
+  position: absolute;
+  top: 62px;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(80, 55, 30, 0.14);
+}
+
+.log-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.log-list li:hover {
+  background: var(--peach);
+}
+
+.log-list-logo,
+.log-strip-logo {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e8dccb;
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.log-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 18px;
+  background: var(--soft);
+  border-radius: 16px;
+  color: #6b5f52;
+  font-size: 15px;
+}
+
+.log-strip b {
+  color: var(--text);
+}
+
+.log-stages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.log-stage {
+  padding: 13px 24px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #ffffff;
+  color: #6b5f52;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.log-stage:hover {
+  background: var(--peach);
+}
+
+.log-stage-on,
+.log-stage-on:hover {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #ffffff;
+}
+
+.log-submit {
+  width: 100%;
+  height: 56px;
+  margin-top: 6px;
+  border: none;
+  border-radius: 18px;
+  background: var(--gradient);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(138, 74, 38, 0.3);
+  cursor: pointer;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+.log-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.log-submit:disabled {
+  background: #ebe6de;
+  color: #8a8175;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.log-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 10px 20px;
+  text-align: center;
+}
+
+.log-success-icon {
+  margin-bottom: 18px;
+  color: #2f7d4f;
+  font-size: 60px;
+}
+
+.log-success h2 {
+  margin: 0 0 10px;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.log-success p {
+  max-width: 380px;
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.log-success-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.log-btn-primary {
+  padding: 15px 28px;
+  border: none;
+  border-radius: 16px;
+  background: var(--gradient);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(138, 74, 38, 0.3);
+  cursor: pointer;
+}
+
+.log-btn-outline {
+  padding: 15px 28px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #ffffff;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.log-btn-outline:hover {
+  background: var(--soft);
+}
+
+@media (max-width: 640px) {
+  .log-page {
+    padding: 16px 12px 50px;
+  }
+
+  .log-card {
+    padding: 24px 20px;
+    border-radius: 22px;
+  }
+
+  .log-title {
+    font-size: 32px;
+  }
+
+  .log-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
 }
